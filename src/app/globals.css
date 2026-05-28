@@ -1,0 +1,36 @@
+/* Global styles for the Design Agency Homepage */
+
+/* Tailwind CSS v4 */
+@import "tailwindcss";
+
+/* Class-based dark mode (toggled by adding 'dark' to <html>) */
+@variant dark (&:where(.dark, .dark *));
+
+/* Design tokens — fonts are injected as CSS variables by next/font/google in layout.jsx */
+@theme {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-playfair), ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-white text-black antialiased overflow-x-hidden;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Dark mode body */
+.dark body {
+  @apply bg-black text-white;
+}
+
+/* Smooth color transitions across all elements on theme switch */
+*,
+*::before,
+*::after {
+  transition-property: background-color, border-color, color;
+  transition-duration: 300ms;
+  transition-timing-function: ease;
+}

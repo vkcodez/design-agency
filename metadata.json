@@ -1,0 +1,6 @@
+{
+  "name": "Design Agency Homepage",
+  "description": "A modern, responsive design agency homepage featuring Hero, Services, Portfolio, and Contact sections.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
